@@ -1,7 +1,5 @@
 # Scheme Pretty-Printer
 
-Group members: Isma Swati, Corbin Brescher
-
 Requires Python 3.10 or newer.
 
 Run from this directory:
