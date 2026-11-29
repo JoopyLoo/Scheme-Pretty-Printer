@@ -41,6 +41,4 @@ R5RS's peculiar identifier `...` is recognized as one identifier; the Java
 reference instead emits three DOT tokens. Malformed quote forms retain their
 full list contents; the reference can discard extra arguments.
 
-AI use: Chatgpt reviewed and applied corrections to parts of the code.
-
 Identifier reference: https://people.csail.mit.edu/jaffer/r5rs_9.html
