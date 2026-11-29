@@ -1,4 +1,4 @@
-# Scheme Pretty-Printer
+# Scheme Pretty Printer
 
 Requires Python 3.10 or newer.
 
